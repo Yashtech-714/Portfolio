@@ -1,0 +1,197 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="UTF-8">
+
+	<!--/ /---- Put your name in the title of the page ----/ /-->
+	<title>Yashas J - Cloud Computing Developer</title>
+	
+	<!--/ /-------- Normalize CSS --------/ /-->
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+	
+	<!--/ /-------- Google Fonts --------/ /-->
+	<!-- Add a link to google fonts here if you want them -->
+	
+	<!--/ /-------- Font Awesome --------/ /-->
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+
+	<!--/ /-------- Your Styles --------/ /-->
+	<link href="styles.css" rel="stylesheet">
+
+	<!--/ /---Put a short description for your site below. 20 words or less---/ /-->
+	<meta name="description" content="Cloud Computing developer specializing in serverless architecture, Flask applications, and distributed systems.">
+
+	<!--/ /-------- Needed For Mobile Devices --------/ /-->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+</head>
+
+<body>
+	
+    <!-- ------------------------------------------------------
+    The site is designed to be mobile first. The wrapper elements
+	are in place for when you get to desktop size to contain the 
+	content.
+    ------------------------------------------------------- -->
+    
+	<header class="primary">
+        <div class="wrapper">
+            
+			<div class="logo-container">
+				<h1>Yashas J<br>Portfolio</h1>
+
+				<!-- ------------------------------------------------------
+				Note that the image of the logo is linked to the home page.
+				------------------------------------------------------- -->
+				<a href="index.html"><img src="https://dummyimage.com/175/4574b5/fff&text=YJ" alt="logo image" id="logo"></a>
+			</div>
+            
+            
+			<!-- ------------------------------------------------------
+            The navigation here is linking to the sections further down
+            the page.
+            ------------------------------------------------------- -->
+			<nav id="mainnav">
+            	<ul>
+                	<li><a href="#work">Work</a></li>
+                    <li><a href="#about-contact">About</a></li>
+                    <li><a href="#about-contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+        </div>
+        
+    </header>
+    
+    <!-- ------------------------------------------------------
+    This is the work section, which has two parts: the featured
+	section and the projects section.
+    ------------------------------------------------------- -->
+    
+    <section id="work">
+   		<div class="wrapper">
+        	<h2>Check Out My Best Projects</h2>
+        	<section class="featured">
+                <article>
+                	<!-- ------------------------------------------------------
+                    Link the image below to the detail page for this project.
+                    Use the page.html file to make that page. Also link the 
+                    anchor tag in the paragraph below to the same page.
+                    ------------------------------------------------------- -->
+                	<a href="#"><img src="https://dummyimage.com/510x300/4574b5/fff&text=Cloud+Computing+Platform" alt="Featured Project"></a>
+                </article>
+                
+                <article>
+                	<h3>Serverless Function Platform</h3>
+                    <h4>Challenge Statement</h4>
+                    <p>Developed a comprehensive Function-as-a-Service (FaaS) platform with integrated object storage capabilities. The system allows users to deploy serverless functions with automatic scaling, while leveraging Supabase for distributed storage. Implemented a Flask-based API layer that handles function orchestration and provides seamless integration with cloud storage services.</p> <p><a href="#">Learn more about the architecture</a></p> 
+                </article>
+            </section> <!-- end row -->
+            
+            
+            <!-- ------------------------------------------------------
+            The projects section is for additional projects. I put four in
+			here, but it could be more, or less. You just have to pay
+			attention to how they wrap, and how many you want per row.
+            
+            Note that each image should be linked to the page with more
+            detailed information about that project. You can use a copy of
+            page.html to create those pages.
+            ------------------------------------------------------- -->
+            
+            <section class="projects">
+            
+            	<article>
+                	<h3>Flask Web Application</h3>
+                	<a href="#"><img src="https://dummyimage.com/340x200/4574b5/fff&text=Flask+API" alt="Flask Application"></a>
+                    <p><strong>Role:</strong> Full Stack Developer</p>
+                    <p><strong>Description:</strong> Built a RESTful API using Flask framework with authentication, routing, and database integration for cloud-based services.</p>
+                </article>
+                
+                <article>
+                	<h3>Supabase Object Store</h3>
+                	<a href="#"><img src="https://dummyimage.com/340x200/4574b5/fff&text=Object+Storage" alt="Storage System"></a>
+                    <p><strong>Role:</strong> Backend Developer</p>
+                    <p><strong>Description:</strong> Implemented a distributed object storage system using Supabase with file management, versioning, and access control features.</p>
+                </article>
+                
+                <article>
+                	<h3>Function as a Service</h3>
+                	<a href="#"><img src="https://dummyimage.com/340x200/4574b5/fff&text=FaaS+Platform" alt="FaaS Platform"></a>
+                    <p><strong>Role:</strong> Cloud Architect</p>
+                    <p><strong>Description:</strong> Created a serverless computing platform that enables users to deploy and execute functions on-demand with automatic scaling.</p>
+                </article>
+				
+				<article>
+                	<h3>Portfolio Website</h3>
+                	<a href="#"><img src="https://dummyimage.com/340x200/4574b5/fff&text=Portfolio+Site" alt="Portfolio"></a>
+                    <p><strong>Role:</strong> Front-end Developer</p>
+                    <p><strong>Description:</strong> Designed and developed a responsive portfolio website to showcase projects and technical skills using modern web technologies.</p>
+                </article>
+            
+            </section><!-- end row -->
+            
+        </div> <!-- end work wrapper -->
+    </section>
+    
+    
+    <!-- ------------------------------------------------------
+    This is the about and contact section. The links in the main
+    navigation link to this section. 
+    ------------------------------------------------------- -->
+    
+    <section id="about-contact" class="secondary">
+   		<div class="wrapper">
+        	
+			<div class="profile-photo">
+            	<img src="https://dummyimage.com/260x260/4574b5/fff&text=Yashas+J" alt="Yashas J's Photo">
+            </div>
+			
+            <article>
+				<h2>About Me</h2>
+				<p>I'm Yashas J, a passionate Computer Science Engineering student at PES University (L Section), currently in my 6th semester. I specialize in Cloud Computing and distributed systems, with a keen interest in building scalable applications and exploring serverless architectures. With hands-on experience in Flask, Python, and modern cloud technologies, I'm dedicated to creating efficient and innovative solutions.</p>
+				<h3>Skills</h3>
+				<p>I specialize in <strong>Cloud Computing</strong>, <strong>Python</strong>, and <strong>Flask</strong> development. I'm proficient in serverless architectures, FaaS platforms, object storage systems, and RESTful API design. Currently expanding my knowledge in distributed systems, containerization, and cloud-native development practices.</p>
+			</article> 
+                
+			<article>
+				<h2>Contact Me!</h2>
+				<p>I'm actively seeking internship opportunities and collaborative projects in cloud computing and software development. Feel free to reach out via email or connect with me on social media to discuss potential opportunities or just to chat about technology!</p>
+
+				<!-- ------------------------------------------------------
+				Be sure to encode your email address at this site, so you 
+				don't get spam. http://wbwip.com/wbw/emailencoder.html
+				------------------------------------------------------- -->
+
+				<p><i class="fa fa-envelope" aria-hidden="true"></i> <a href="mailto:&#121;&#097;&#115;&#104;&#097;&#115;&#106;&#064;&#101;&#120;&#097;&#109;&#112;&#108;&#101;&#046;&#099;&#111;&#109;">&#121;&#097;&#115;&#104;&#097;&#115;&#106;&#064;&#101;&#120;&#097;&#109;&#112;&#108;&#101;&#046;&#099;&#111;&#109;</a><br>
+				<i class="fa fa-phone" aria-hidden="true"></i> +91 98765-43210</p>
+
+				<!-- ------------------------------------------------------
+				You can see here that I have included font-awesome. It is used
+				to create the icons above and below. You can go to the font-awesome
+				website to see the available icons and swap some out.
+				------------------------------------------------------- -->
+
+				<p class="social">
+					<a href="https://github.com/yashasj" target="_blank"><i class="fab fa-github"></i></a>
+					<a href="https://linkedin.com/in/yashasj" target="_blank"><i class="fab fa-linkedin"></i></a> 
+					<a href="https://twitter.com/yashasj" target="_blank"><i class="fab fa-twitter-square"></i></a>
+				</p>
+			</article>
+                   
+        </div>
+    </section>
+    
+    
+    <!-- ------------------------------------------------------
+    The footer section is not doing much on this page. Add more
+    content if necessary.
+    ------------------------------------------------------- -->
+    <footer class="primary">
+    	<div class="wrapper">
+        	<p class="centered">&copy; 2026 Yashas J - All rights reserved</p>
+        </div>
+    </footer>
+
+</body>
+</html>
